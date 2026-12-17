@@ -1,5 +1,5 @@
 # Ro-n-kov-projekt
-rp
+
 # Přepastování procesoru – postup a dokumentace realizace
 
 ## 1. Cíl projektu
