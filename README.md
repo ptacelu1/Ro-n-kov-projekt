@@ -9,8 +9,7 @@ Cílem mého ročníkového projektu je přepastování procesoru, zdokumentovat
 - **Aktuální stav:** Přepastování provádím samostatně na svém stolním počítači (Model CPU: AMD Ryzen 7 5800X 8-Core Processor)
 - **Fotky v repozitáři:** Všechny snímky jsou uloženy ve složce `img/` a průběžně je doplňuji podle jednotlivých kroků.
 
-![Výchozí stav zařízení](img/01-vychozi-stav-a-teploty.png)
-
+![Výchozí stav zařízení] zde bude foto
 ## 3. Členové týmu a poděkování
 - **Řešitel:** Lukáš Ptáček (to jsem já)
 - **Poděkování:** Chtěl bych poděkovat Tátovi za půjčení pasty a za rady, taky samozřejmě mému učitelovi panu Vinterovi a ještě AI asistentovi Gemini za pomoc designování repozitáře.
@@ -34,24 +33,21 @@ Cílem mého ročníkového projektu je přepastování procesoru, zdokumentovat
 - Otevřel jsem bednu počítače, odpojil napájení ventilátoru a povolil chladič.
 - Vyfotil jsem stav staré termální pasty a znečištění chladiče.
 
-![Stav staré pasty a chladiče](img/02-demontaz-a-stara-pasta.jpg)
-
+![Stav staré pasty a chladiče] zde bude foto
 ### Krok 3: Vyčištění kontaktních ploch
 - Starou pastu jsem setřel suchou utěrkou z mikrovlákna a plochy dočistil isopropylalkoholem.
 - Vyčistil jsem prach z chladiče a nechal všechny části důkladně proschnout.
 
-![Vyčištěné kontaktní plochy](img/03-vycistene-plochy.jpg)
-
+![Vyčištěné kontaktní plochy] zde bude foto
 ### Krok 4: Aplikace nové teplovodivé pasty
 - Zkontroloval jsem uložení procesoru a nanesl nové množství pasty tak, aby po přitlačení chladiče vytvořila tenkou vrstvu bez přetečení mimo určenou plochu.
 
-![Nanesení nové pasty](img/04-aplikace-nove-pasty.jpg)
-
+![Nanesení nové pasty] zde bude foto
 ### Krok 5: Složení a kontrolní měření
 - Chladič jsem vrátil zpět, pořádně dotáhl, zapojil ventilátor a zavřel bednu.
 - Po spuštění jsem ověřil chod ventilátoru a zopakoval zátěžový test pro porovnání teplot.
 
-![Výsledné teploty po přepastování](img/05-v
+![Výsledné teploty po přepastování] zde bude foto
 
 ## 6. Naměřené výsledky a vlastní práce
 | Stav | Teplota v klidu (Idle) | Teplota v zátěži (Load) ||
