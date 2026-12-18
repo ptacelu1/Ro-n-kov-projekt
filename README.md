@@ -17,7 +17,7 @@ Cílem mého ročníkového projektu je přepastování procesoru, zdokumentovat
 ---
 
 ## 4. Potřebné vybavení a bezpečnost
-- **Vybavení:** nová teplovodivá pasta, isopropylalkohol (IPA) nebo čisticí ubrousky na elektroniku, utěrka z mikrovlákna, vhodný šroubovák, případně stlačený vzduch.
+- **Vybavení:** nová termalní pasta, isopropylalkohol (IPA) nebo čisticí ubrousky na elektroniku, utěrka z mikrovlákna, vhodný šroubovák, případně stlačený vzduch.
 - **Bezpečnost:**
   - Počítač před rozebíráním vypnu, odpojím ze sítě a vybiju statickou elektřinu.
   - Při rozebírání pracuji citlivě a bez hrubé síly, aby nedošlo k poškození desky
