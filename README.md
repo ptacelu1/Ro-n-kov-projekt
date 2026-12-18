@@ -54,10 +54,10 @@ Cílem mého ročníkového projektu je přepastování procesoru, zdokumentovat
 ![Výsledné teploty po přepastování](img/05-v
 
 ## 6. Naměřené výsledky a vlastní práce
-| Stav | Teplota v klidu (Idle) | Teplota v zátěži (Load) | Poznámka |
+| Stav | Teplota v klidu (Idle) | Teplota v zátěži (Load) ||
 | :--- | :---: | :---: | :--- |
-| Před přepastováním | -- °C | -- °C | *doplň reálná data* |
-| Po přepastování | -- °C | -- °C | *doplň reálná data* |
+| Před přepastováním | -- °C | -- °C ||
+| Po přepastování | -- °C | -- °C ||
 
 - **Co bylo mou prací / jaké problémy jsem řešil:** [Popiš reálný průběh – např. zaschlá pasta, špatný přístup ke šroubku, úprava množství pasty, rozdíl teplot, co jsi vylepšil[cite: 2, 3].]
 - 
